@@ -1,0 +1,7 @@
+node_modules/
+android/
+ios/
+resources/
+www/lib/
+www/fonts/
+www/*.png
