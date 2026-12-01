@@ -1,0 +1,7 @@
+{
+  "appId": "com.obaidllah.lawhat",
+  "appName": "لوحة الأعمال",
+  "webDir": "www",
+  "backgroundColor": "#171615",
+  "android": { "backgroundColor": "#171615" }
+}
