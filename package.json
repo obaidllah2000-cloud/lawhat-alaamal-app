@@ -1,0 +1,23 @@
+{
+  "name": "lawhat-alaamal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "لوحة الأعمال — تطبيق متابعة المبيعات والحسابات والمنتجات",
+  "scripts": {
+    "android": "cap add android && capacitor-assets generate --android --iconBackgroundColor '#171615' --iconBackgroundColorDark '#171615' --splashBackgroundColor '#171615' --splashBackgroundColorDark '#171615' && cap sync android",
+    "prepare-web": "bash scripts/prepare.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.1.2",
+    "@capacitor/core": "6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "3.0.5",
+    "@capacitor/cli": "6.1.2",
+    "xlsx": "0.18.5",
+    "motion": "11.11.13",
+    "@fontsource/ibm-plex-sans-arabic": "5.1.0",
+    "@fontsource/readex-pro": "5.1.0",
+    "@supabase/supabase-js": "2.45.4"
+  }
+}
